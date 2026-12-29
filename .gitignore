@@ -1,0 +1,108 @@
+# ==========================================
+# Node.js / React / Vite
+# ==========================================
+
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# Python
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# R1 Training - Generated Files
+# ==========================================
+
+# Training logs
+r1-training/logs/
+*.log
+
+# Model checkpoints and weights
+r1-training/models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# Generated datasets and experiment outputs
+r1-training/data/
+r1-training/datasets/
+r1-training/outputs/
+r1-training/checkpoints/
+wandb/
+mlruns/
+
+# ==========================================
+# Environment and secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# ==========================================
+# IDEs and operating systems
+# ==========================================
+
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ==========================================
+# Miscellaneous
+# ==========================================
+
+*.tmp
+*.bak
+*.swp
+*.swo
